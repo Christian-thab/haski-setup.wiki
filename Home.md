@@ -6,7 +6,7 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 # Setup Steps
 * Clone the Repo (https://github.com/Christian-thab/haski-setup.git)
 * cli: docker network create traefik_gateway
-* fill in a correct EMail address
+* fill in a correct EMail address in traefik/traefik.yml
 * Start the Traefik container in the `traefik` folder with `docker compose up -d`
 * Generate the keys for the Backend (follow the instructions [here](https://github.com/HASKI-RAK/HASKI-Backend#setup)) in the `backend/keys` folder
 * in moodle/docker-compose.yml substitute bitnami -> bitnamilegacy
