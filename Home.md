@@ -9,7 +9,6 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 * fill in a correct EMail address in traefik/traefik.yml
 * Start the Traefik container in the `traefik` folder with `docker compose up -d`
 * Generate the keys for the Backend (follow the instructions [here](https://github.com/HASKI-RAK/HASKI-Backend#setup)) in the `backend/keys` folder
-* in moodle/docker-compose.yml substitute bitnami -> bitnamilegacy
 * Start the Moodle Container in the Moodle folder with `docker compose up -d`
 * Log in to the Moodle System (Inital User Name: user, initial password: bitnami)
 * Go to `Site Administration -> Plugins -> Manage Tools` to set up the LTI Tool
