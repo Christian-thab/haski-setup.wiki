@@ -4,11 +4,8 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 
 ***
 # Setup Steps
-* Clone the Repo (https://github.com/HASKI-RAK/setup.git)
+* Clone the Repo (https://github.com/Christian-thab/haski-setup.git)
 * cli: docker network create traefik_gateway
-* traefik.yml: edit "storage: "/letsencrypt/acme.json"" -> "storage: "/certs/acme.json""
-* delete "file:
-    directory: "/etc/traefik/dynamic""
 * fill in a correct EMail address
 * Start the Traefik container in the `traefik` folder with `docker compose up -d`
 * Generate the keys for the Backend (follow the instructions [here](https://github.com/HASKI-RAK/HASKI-Backend#setup)) in the `backend/keys` folder
