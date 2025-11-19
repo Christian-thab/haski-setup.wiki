@@ -11,6 +11,7 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 * Generate the keys for the Backend (follow the instructions [here](https://github.com/HASKI-RAK/HASKI-Backend#setup)) in the `backend/keys` folder
 * Start the Moodle Container in the Moodle folder with `docker compose up -d`
 * Log in to the Moodle System (Inital User Name: user, initial password: bitnami)
+* Change password (Preferences -> Change password)
 * Go to `Site Administration -> Plugins -> Manage Tools` to set up the LTI Tool
 * Click on `Configure a tool manually` 
 
